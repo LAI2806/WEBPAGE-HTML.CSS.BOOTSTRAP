@@ -1,0 +1,45 @@
+.navbar .nav-link {
+  color: white;            
+}
+.navbar .nav-link:hover {
+  color: grey;           
+}
+.custom-brand{
+    margin-left: 8.5rem;
+}
+.custom-nav{
+    margin-right: 8.5rem;
+}
+.title{
+    margin-left: 5.5rem;
+}
+.custom-card{
+    margin-left: 5.5rem;
+}
+.title1 {
+  color: #007bff; 
+}
+.badge{
+    margin-right: 6rem;
+}
+.events .list-group-item {
+  padding: 12px 16px;    
+  line-height: 1.2;
+}
+
+.events .fw-semibold {
+  font-size: 14px;
+}
+
+.events small {
+  font-size: 12px;
+  line-height: 1.2;
+  margin-top: 2px;
+  display: block;
+}
+.events .list-group-item span {
+  min-width: 50px;
+  text-align: right;
+}
+
+

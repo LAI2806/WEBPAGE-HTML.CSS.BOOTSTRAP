@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile</title>
+
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+<section class="header" id="header">
+  <nav class="navbar navbar-expand-lg bg-primary">
+    <div class="container-fluid">
+      <a class="navbar-brand text-white custom-brand" href="#"><strong>TechSummit 2025</strong></a>
+      <button class="navbar-toggler" type="button" 
+        data-bs-toggle="collapse" 
+        data-bs-target="#navbarNav"
+        aria-controls="navbarNav" 
+        aria-expanded="false" 
+        aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+
+        <ul class="navbar-nav ms-auto custom-nav">
+          <li class="nav-item">
+            <a class="nav-link active text-white" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link disabled text-white-50" href="#">Speakers</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link disabled text-white-50" href="#">Schedule</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</section>
+<section id="join" class="section">
+    <div class = "container d-flex justify-content-center">
+    <div class="card text-center mt-4" style="width: 59rem;">
+  <div class="card-body">
+    <h1 class="card-title pt-4"><strong>Join The Revolution</strong></h1>
+    <p class="card-text">The biggest HTML & CSS conference of the year</p>
+    <a href="#" class="btn btn-primary mb-4">Reserve Your Seat</a>
+  </div>
+</div>
+</div>
+</section>
+<div class="container">
+  <div class="row">
+    <div class="col-md-8 ">
+        <section id="billing" class="billing">
+            <h5 class ="title mt-3">Billing Addres</h5>
+            <div class="card custom-card" style = "width: 40rem">
+            <div class="card-body">
+                <form class="row g-3">
+                    <div class="col-md-6">
+                        <label for="inputEmail4" class="form-label">First Name</label>
+                        <input type="email" class="form-control" id="inputEmail4">
+                    </div>
+                    <div class="col-md-6">
+                        <label for="inputPassword4" class="form-label">Last Name</label>
+                        <input type="password" class="form-control" id="inputPassword4">
+                    </div>
+                    <div class="col-12">
+                        <label for="inputAddress" class="form-label">Email</label>
+                        <input type="text" class="form-control" id="inputAddress" placeholder="@hahahah.gmail.com">
+                    </div>
+                    <div class="col-md-4">
+                    <label for="inputState" class="form-label">Country</label>
+                    <select id="inputState" class="form-select">
+                    <option selected>Choose...</option>
+                    <option>...</option>
+                    </select>
+                </div>
+                <div class="col-md-2">
+                    <label for="inputZip" class="form-label">Zip</label>
+                    <input type="text" class="form-control" id="inputZip">
+                </div>
+
+                <div class = "message">
+                    <hr class="hr"/>
+                    <input type="checkbox">
+                        Shipping address is the same as my billing address
+                    <br>
+                      <input type="checkbox">
+                         Save this information for next time
+                    <hr class="hr"/>
+                </div>        
+                <button type="button" class="btn btn-primary" style="width: 700px">
+                    Continue to Checkout
+                </button>
+        </section>
+    </div>
+    <div class="col-md-4" >
+     <section id="events" class="events">
+        <div class="d-flex justify-content-between align-items-center">
+            <h5 class ="title1 mt-3 me-5" text-primary>Event Perks</h5>
+            <span class="badge bg-primary rounded-pill">3</span>
+        </div>
+        <div class = "card" style="width: 17rem">
+            <div class="card-body p-0">
+                <ul class="list-group list-group-flush">
+                    <li class="list-group-item d-flex justify-content-between">
+                        <div>
+                            <div class="fw-semibold">Workshops</div>
+                            <small class="text-muted">Hands-on Bootstrap training</small>
+                        </div>
+                        <span class="text-muted">$0</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between">
+                        <div>
+                            <div class="fw-semibold">Free Lunch</div>
+                            <small class="text-muted">Gourmet catering</small>
+                        </div>
+                        <span class="text-muted">$0</span>
+                    </li>  
+                    <li class="list-group-item d-flex justify-content-between">
+                        <div>
+                            <div class="fw-semibold text-success">Early Bird Promo</div>
+                            <small class="text-success">CODE: HTML5</small>
+                        </div>
+                        <span class="text-success">−$20</span>
+                        </li>
+                    </ul>
+                    <div class="card-body d-flex justify-content-between border-top py-3 px-3">
+
+                        <span>Total (USD)</span>
+                        <strong>$150</strong>
+                    </div>
+            </div>
+            </div>
+        </div>
+     </section>
+</body>
+</html>
